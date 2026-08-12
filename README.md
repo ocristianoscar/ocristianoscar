@@ -1,6 +1,6 @@
 # Cristian Oscar Ovando
 
-Analista de datos y automatización con IA. vivo en Mar del Plata, Argentina.
+Analista de datos y automatización con IA. Vivo en Mar del Plata, Argentina.
 
 ## Proyectos actuales
 
