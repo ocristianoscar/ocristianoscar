@@ -13,13 +13,15 @@ análisis tres veces por semana. Dataset público:
 
 ## Stack (o he usado alguna vez)
 
-Python · SQL · C · Java · JavaScript · Excel avanzado (tablas dinámicas, macros,
-Solver) · Google Sheets · diseño y operación de agentes de IA
+Python · SQL · C · Java · JavaScript · PHP · Excel avanzado (tablas dinámicas, macros,
+Solver) · Google Sheets · diseño y operación de agentes de IA · Claude Code ·
+Claude Design · ChatGPT Codex
 
 ## Repos
 
 - [`archive`](https://github.com/ocristianoscar/archive) — proyectos anteriores de programación
 - [`datos-del-delito-mdp-public`](https://github.com/ocristianoscar/datos-del-delito-mdp-public) — versión pública y anonimizada del dataset de criminalidad de Mar del Plata
+- [`agentes`](https://github.com/ocristianoscar/agentes) — colección de agentes de IA a medida, incluida
 
 ## Contacto
 
