@@ -19,9 +19,9 @@ Claude Design · ChatGPT Codex
 
 ## Repos
 
-- [`archive`](https://github.com/ocristianoscar/archive) — proyectos anteriores de programación
 - [`datos-del-delito-mdp-public`](https://github.com/ocristianoscar/datos-del-delito-mdp-public) — versión pública y anonimizada del dataset de criminalidad de Mar del Plata
 - [`agentes`](https://github.com/ocristianoscar/agentes) — colección de agentes de IA a medida
+- [`archive`](https://github.com/ocristianoscar/archive) — proyectos anteriores de programación
 
 ## Contacto
 
